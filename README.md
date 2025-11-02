@@ -29,7 +29,7 @@ A React application demonstrating routing and cart management using React Router
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/your-username/add-to-cart-router.git
+    git clone https://github.com/Bhuviofficial/add-to-cart-router
     cd add-to-cart-router
     ```
 
